@@ -1,11 +1,11 @@
 {
     "channels": {
         "main": {
-            "version": "0.5.3",
-            "file": "tigerLin CustomTrans V0.5.3.json",
-            "sha256": "d88d1e5443c803a4e94494ff855f6dbf38a5c1c782e7ca18a4aa43b87e0df234",
-            "game": "1.0.1",
-            "date": "2026-11-14"
+            "version": "0.5.3.1",
+            "file": "tigerLin CustomTrans V0.5.3.1.json",
+            "sha256": "902cc0eeb05d39d6e6653cdc7468e9ce7472f4e2c0f309f10d948c9067ff85be",
+            "game": "1.0.2",
+            "date": "2026-11-29"
         }
     }
 }
